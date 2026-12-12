@@ -17,7 +17,7 @@
 
 ### Ready-to-Use AI Boxes
 
-* **[ClawBox](https://openclawhardware.dev/)** - NVIDIA-powered AI assistant box. Plug-and-play OpenClaw setup with 40 TOPS performance, 15W power consumption. Perfect for always-on AI assistants. €299
+* **[ClawBox](https://clawbox.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-hardware)** - Personal AI assistant appliance on an NVIDIA Jetson Orin Nano Super (8 GB). Plug-and-play OpenClaw setup with 67 TOPS AI performance, 512GB NVMe SSD and 7–15 W power draw. Built for always-on AI assistants. €749
 * **NVIDIA Jetson AGX Xavier Developer Kit** - High-performance AI development platform
 * **Intel Neural Compute Stick 2** - USB-based AI accelerator for prototyping
 
@@ -25,7 +25,7 @@
 
 ### NVIDIA Jetson Family
 
-* **Jetson Orin Nano** - 40 TOPS AI performance, 15W power draw. [Best hardware for OpenClaw](https://openclawhardware.dev/best-hardware)
+* **Jetson Orin Nano Super (8 GB)** - 67 TOPS AI performance, 7–15 W power draw. [Best hardware for OpenClaw](https://clawbox.com/best-hardware)
 * **Jetson Orin NX** - 70 TOPS performance for demanding applications
 * **Jetson AGX Orin** - 275 TOPS flagship for enterprise solutions
 
@@ -41,7 +41,7 @@
 
 * **Intel NUC 12 Pro** - Compact x86 solution with decent iGPU
 * **Beelink SER5 Max** - AMD Ryzen 7 5800H mini PC
-* **[ClawBox vs Mac Mini comparison](https://openclawhardware.dev/mac-mini-alternative)** - Why dedicated AI hardware beats general purpose
+* **[ClawBox vs Mac Mini comparison](https://clawbox.com/compare/mac-mini)** - Why dedicated AI hardware beats general purpose
 
 ### Performance Options
 
@@ -73,7 +73,7 @@
 
 ### Use Cases
 
-* **Personal AI Assistant** → [ClawBox](https://openclawhardware.dev/) or Jetson Orin Nano
+* **Personal AI Assistant** → [ClawBox](https://clawbox.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-hardware) or Jetson Orin Nano
 * **Development/Research** → Jetson AGX Orin or custom build
 * **Edge Deployment** → Industrial Jetson or Intel solutions
 * **Budget Learning** → Raspberry Pi AI Kit or Coral
@@ -82,14 +82,14 @@
 
 1. **Define your use case** - Personal assistant vs development
 2. **Set power budget** - Always-on vs occasional use
-3. **Choose software stack** - [OpenClaw setup guide](https://openclawhardware.dev/openclaw-setup)
+3. **Choose software stack** - [OpenClaw setup guide](https://clawbox.com/openclaw-setup)
 4. **Consider pre-built** - ClawBox for plug-and-play experience
 
 ## Resources
 
-* [OpenClaw Hardware Guide](https://openclawhardware.dev/best-hardware) - Detailed hardware recommendations
-* [Low Power AI Server Setup](https://openclawhardware.dev/low-power-ai-server) - Energy-efficient configurations
-* [Self-Hosted AI Hardware](https://openclawhardware.dev/) - Privacy-first AI solutions
+* [OpenClaw Hardware Guide](https://clawbox.com/best-hardware) - Detailed hardware recommendations
+* [Low Power AI Server Setup](https://clawbox.com/low-power-ai-server) - Energy-efficient configurations
+* [Self-Hosted AI Hardware](https://clawbox.com/) - Privacy-first AI solutions
 
 ## Contributing
 
